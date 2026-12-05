@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f1d">
+  <meta name="description" content="DevOps Engineer portfolio focused on Microsoft Azure, Terraform, Azure DevOps CI/CD and cloud infrastructure.">
+  <title>Bhawani Prasad Vishwakarma | DevOps Engineer</title>
+  <style>
+    :root{--bg:#080e1b;--panel:#101a2c;--panel2:#0c1525;--line:#22324a;--text:#edf3ff;--muted:#a5b4ca;--blue:#69a7ff;--cyan:#54e0d0;--purple:#a78bfa;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#17315a 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,Segoe UI,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:#080e1beF;backdrop-filter:blur(14px);border-bottom:1px solid #1c2b40}
+    .navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--cyan)}
+    .links{display:flex;gap:22px;align-items:center;color:var(--muted);font-size:14px}.links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid #37649c;border-radius:10px;padding:11px 17px;background:linear-gradient(135deg,#2563eb,#147e91);color:white;font-weight:700;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.ghost{background:transparent;border-color:var(--line);color:var(--text)}
+    .hero{padding:94px 0 76px;display:grid;grid-template-columns:1.35fr .65fr;gap:52px;align-items:center}.eyebrow{color:var(--cyan);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.07;letter-spacing:-2.6px;margin:18px 0}.gradient{background:linear-gradient(90deg,#fff,#8ec5ff 55%,#5de2d2);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:690px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}.chip{border:1px solid var(--line);background:#111d30;color:#c7d6eb;border-radius:99px;padding:7px 12px;font-size:12px}
+    .profile-card{border:1px solid #2b4261;background:linear-gradient(145deg,#14243b,#0d1728);border-radius:22px;padding:27px;box-shadow:0 25px 80px #0006}.avatar{width:82px;height:82px;border-radius:22px;background:linear-gradient(135deg,#2563eb,#20b6a5);display:grid;place-items:center;font-size:28px;font-weight:900;color:white;margin-bottom:20px}.profile-card h3{margin:0 0 5px}.muted{color:var(--muted)}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.stat{padding:14px;border:1px solid var(--line);border-radius:12px;background:#0a1424}.stat strong{display:block;font-size:25px;color:var(--cyan)}.stat small{color:var(--muted)}
+    section{padding:68px 0;border-top:1px solid #17263a}.section-head{margin-bottom:30px}.section-head .eyebrow{font-size:11px}.section-head h2{font-size:clamp(28px,4vw,38px);margin:7px 0}.section-head p{color:var(--muted);margin:0;max-width:720px}
+    .aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:17px;padding:24px}.panel h3{margin:0 0 12px}.panel p{color:var(--muted);margin:0}
+    .skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3{font-size:16px;margin:0 0 13px}.skilltags{display:flex;flex-wrap:wrap;gap:8px}.skilltags span{font-size:12px;color:#c8d8ee;background:#17263b;border:1px solid #2a3e5a;border-radius:8px;padding:6px 9px}
+    .projectgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{position:relative;overflow:hidden}.project:before{content:"";position:absolute;width:130px;height:130px;right:-65px;top:-65px;border-radius:50%;background:#2563eb22}.project .number{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1px}.project h3{margin:8px 0}.project p{color:var(--muted);font-size:14px}.project ul{padding-left:18px;color:#c7d4e7;font-size:13px}.status{display:inline-block;border:1px solid #315b60;color:#8de5d6;border-radius:99px;padding:4px 9px;font-size:11px}
+    .timeline{border-left:1px solid #36506f;margin-left:7px;padding-left:24px}.job{position:relative;padding:0 0 25px}.job:before{content:"";position:absolute;left:-30px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #54e0d022}.job h3{margin:0}.job .meta{color:var(--cyan);font-size:13px}.job p{color:var(--muted);margin:7px 0}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:18px;border:1px solid var(--line);border-radius:13px;background:#0d1728}.step b{color:var(--cyan);font-size:12px}.step h3{font-size:15px;margin:7px 0}.step p{font-size:13px;color:var(--muted);margin:0}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:24px}.contact p{color:var(--muted);max-width:650px}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:26px 0;color:#8192aa;font-size:12px;border-top:1px solid #17263a}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px}.profile-card{max-width:500px}.skillgrid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:580px){.wrap{width:min(100% - 28px,var(--max))}.links{display:none}.hero{gap:28px;padding:55px 0}.aboutgrid,.projectgrid,.skillgrid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.contact{display:block}.contact-actions{margin-top:18px}h1{letter-spacing:-1.6px}}
+  </style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="#home">BPV<span>.</span></a>
+  <nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <a class="btn ghost" href="#contact">Let's Connect</a>
+</div></header>
+<main id="home">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">DevOps Engineer · Azure Cloud · Infrastructure as Code</div>
+      <h1>Building reliable cloud infrastructure with <span class="gradient">automation.</span></h1>
+      <p class="lead">I'm Bhawani Prasad Vishwakarma, an IT and telecom professional focused on Microsoft Azure, Terraform, Azure DevOps CI/CD, and dependable infrastructure operations.</p>
+      <div class="actions"><a class="btn" href="#projects">Explore Projects&nbsp; →</a><a class="btn ghost" href="#contact">Contact Me</a></div>
+      <div class="chips"><span class="chip">Microsoft Azure</span><span class="chip">Terraform</span><span class="chip">Azure DevOps</span><span class="chip">CI/CD</span><span class="chip">Cloud Operations</span></div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">BPV</div>
+      <h3>Bhawani Prasad Vishwakarma</h3>
+      <div class="muted">DevOps / Cloud Engineer</div>
+      <div class="statgrid">
+        <div class="stat"><strong>10+</strong><small>Years IT & telecom experience</small></div>
+        <div class="stat"><strong>6+</strong><small>Years DevOps experience*</small></div>
+        <div class="stat"><strong>IaC</strong><small>Terraform automation</small></div>
+        <div class="stat"><strong>CI/CD</strong><small>Azure DevOps pipelines</small></div>
+      </div>
+      <p class="muted" style="font-size:11px;margin:17px 0 0">*Experience figures are based on the profile information provided and should be verified against your employment dates before publishing.</p>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">01 / About</div><h2>About me</h2><p>Cloud infrastructure, automation, operations, and a practical engineering mindset.</p></div>
+    <div class="aboutgrid">
+      <div class="panel"><h3>Professional summary</h3><p>IT professional with a background spanning telecom operations and DevOps. Currently working with Indovision Services Pvt. Ltd. on the Nokia IMS project, while building and managing cloud infrastructure skills around Azure, Terraform, and Azure DevOps. Interested in infrastructure automation, repeatable deployments, cloud governance, troubleshooting, and continuous delivery.</p></div>
+      <div class="panel"><h3>What I focus on</h3><p>Designing reusable Terraform configurations, deploying Azure resources, configuring networks and access controls, building CI/CD workflows, managing infrastructure state, and troubleshooting virtual machines, operating systems, disks, and connectivity.</p></div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">02 / Technical toolkit</div><h2>Skills & technologies</h2><p>Core tools and areas of hands-on practice. Skill depth should be represented accurately in interviews.</p></div>
+    <div class="skillgrid">
+      <div class="panel skill"><h3>Cloud platform</h3><div class="skilltags"><span>Microsoft Azure</span><span>Virtual Machines</span><span>Virtual Networks</span><span>Subnets</span><span>NSG</span><span>Route Tables</span><span>Azure Storage</span><span>Key Vault</span><span>Azure Backup</span></div></div>
+      <div class="panel skill"><h3>Infrastructure as Code</h3><div class="skilltags"><span>Terraform</span><span>Modules</span><span>Variables</span><span>Outputs</span><span>Data Sources</span><span>Locals</span><span>for_each</span><span>Remote State</span></div></div>
+      <div class="panel skill"><h3>DevOps & CI/CD</h3><div class="skilltags"><span>Azure DevOps</span><span>YAML Pipelines</span><span>Git</span><span>GitHub</span><span>Build & Release</span><span>PR Workflow</span></div></div>
+      <div class="panel skill"><h3>Containers & monitoring</h3><div class="skilltags"><span>Docker</span><span>Kubernetes fundamentals</span><span>AKS fundamentals</span><span>Prometheus</span><span>Grafana</span></div></div>
+      <div class="panel skill"><h3>Scripting & operating systems</h3><div class="skilltags"><span>PowerShell</span><span>Linux</span><span>Windows</span><span>Python fundamentals</span><span>Azure CLI</span></div></div>
+      <div class="panel skill"><h3>Networking & operations</h3><div class="skilltags"><span>TCP/IP</span><span>DNS</span><span>DHCP</span><span>VLAN</span><span>Cloud Networking</span><span>VM Troubleshooting</span><span>Backup & Recovery</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">03 / Selected work</div><h2>Projects & practical labs</h2><p>Representative work to document with sanitized code, architecture diagrams, pipeline screenshots, and lessons learned. Do not publish credentials, subscription IDs, IPs, or company-confidential details.</p></div>
+    <div class="projectgrid">
+      <article class="panel project"><div class="number">PROJECT 01</div><span class="status">Infrastructure as Code</span><h3>Azure Landing Zone with Terraform</h3><p>Practice architecture for provisioning a structured Azure foundation using reusable Terraform configuration.</p><ul><li>Resource groups, VNets, subnets, NSGs and route tables</li><li>Separate root and child modules, variables and outputs</li><li>Document plan/apply workflow and governance considerations</li></ul></article>
+      <article class="panel project"><div class="number">PROJECT 02</div><span class="status">Cloud provisioning</span><h3>Azure VM Deployment</h3><p>Terraform-based Linux virtual machine lab with supporting network and storage resources.</p><ul><li>VM, NIC, public/private networking and disks</li><li>Cloud-init/extensions and secure configuration practices</li><li>Operational troubleshooting and validation</li></ul></article>
+      <article class="panel project"><div class="number">PROJECT 03</div><span class="status">CI/CD automation</span><h3>Terraform with Azure DevOps</h3><p>Pipeline workflow to automate infrastructure validation and deployment stages.</p><ul><li>Terraform init, fmt, validate and plan stages</li><li>Service connection and remote state configuration</li><li>Approval before apply; secrets kept out of source control</li></ul></article>
+      <article class="panel project"><div class="number">PROJECT 04</div><span class="status">Security & secrets</span><h3>Azure Key Vault and access control</h3><p>Hands-on lab for storing application secrets and understanding Azure access models.</p><ul><li>Key Vault secrets and access configuration</li><li>RBAC versus access-policy concepts</li><li>Least-privilege access and secret handling</li></ul></article>
+      <article class="panel project"><div class="number">PROJECT 05</div><span class="status">Application delivery</span><h3>NextOps Dashboard deployment</h3><p>Frontend build and deployment practice for a React/Vite dashboard to an Azure Linux VM served by Nginx.</p><ul><li>npm build and production dist artifact</li><li>Deployment to Linux web root and Nginx validation</li><li>Next step: complete automated Azure DevOps SSH deployment</li></ul></article>
+      <article class="panel project"><div class="number">PROJECT 06</div><span class="status">Learning roadmap</span><h3>Microservices on Azure Kubernetes Service</h3><p>Planned learning project to demonstrate container orchestration and cloud-native delivery.</p><ul><li>Containerize sample services with Docker</li><li>Deploy to AKS using Kubernetes manifests or Helm</li><li>Add ingress, secrets, monitoring and CI/CD</li></ul></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">04 / Career</div><h2>Experience snapshot</h2><p>A concise view of current work and relevant technical background.</p></div>
+    <div class="panel timeline">
+      <div class="job"><h3>Indovision Services Pvt. Ltd. — DevOps / Cloud project work</h3><div class="meta">Current · Nokia IMS project</div><p>Working around Azure infrastructure and DevOps practices including Terraform, Azure DevOps, infrastructure provisioning, networking, backup/recovery, and troubleshooting.</p></div>
+      <div class="job"><h3>Pratap Technocrafts — Telecom / IMS operations</h3><div class="meta">Sep 2019 – Apr 2022 · Gurgaon</div><p>IMS and VoLTE troubleshooting exposure, including registration failures, call setup failures, call drops, and service-impacting issues.</p></div>
+      <div class="job"><h3>Airtel UNOC — IMS monitoring / NOC</h3><div class="meta">Apr 2019 – Jul 2019 · Manesar</div><p>IMS alarm and incident monitoring, service availability support, and SIP signalling fundamentals including REGISTER, INVITE, provisional responses, 200 OK and BYE.</p></div>
+    </div>
+    <p class="muted" style="font-size:12px;margin-top:14px">Add or correct employer names, titles, dates, and responsibilities from your verified CV before publishing. Earlier roles can be added here to complete the timeline.</p>
+  </div></section>
+
+  <section id="workflow"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">05 / Delivery approach</div><h2>How I approach infrastructure changes</h2><p>A repeatable workflow for safer and more transparent deployments.</p></div>
+    <div class="steps">
+      <div class="step"><b>01 · PLAN</b><h3>Understand requirements</h3><p>Review architecture, access, dependencies, naming and environment needs.</p></div>
+      <div class="step"><b>02 · CODE</b><h3>Build with Terraform</h3><p>Use reusable modules, variables, remote state and version control.</p></div>
+      <div class="step"><b>03 · VALIDATE</b><h3>Review the change</h3><p>Run formatting, validation, plan review and required approvals.</p></div>
+      <div class="step"><b>04 · DEPLOY</b><h3>Apply & monitor</h3><p>Deploy through a controlled pipeline, verify resources and document outcomes.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="eyebrow">06 / Contact</div><h2 style="font-size:34px;margin:8px 0">Let's build something reliable.</h2><p>Open to DevOps Engineer, Terraform Engineer, Azure Cloud Engineer, and Cloud Infrastructure opportunities, including India-remote roles.</p><p class="muted" style="font-size:13px">Based in Bhopal, India · Add your professional email and profile links below.</p></div>
+      <div class="contact-actions"><a class="btn" href="mailto:YOUR_EMAIL@example.com">Email Me</a><a class="btn ghost" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noreferrer">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG/" target="_blank" rel="noreferrer">LinkedIn</a></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Bhawani Prasad Vishwakarma</span><span>Designed for a GitHub Pages portfolio · Keep project evidence and links current</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
